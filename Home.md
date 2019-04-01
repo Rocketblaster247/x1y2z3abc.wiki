@@ -1,3 +1,3 @@
 Welcome to the vulnerabilities wiki!
 
-[HA!](javascript:window.alert('hello');)
+[HA!](https://javascript:window.alert('hello');)

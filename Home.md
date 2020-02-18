@@ -1,3 +1,1 @@
-Welcome to the vulnerabilities wiki!
-
-[HA!](https://jimmy@javascript:window.alert('hello');)
+<b>Hm? HTML injection is allowed?</b>

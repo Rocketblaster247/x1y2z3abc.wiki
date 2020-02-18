@@ -1,1 +1,4 @@
-<b style="color:red;">Hm? HTML injection is allowed?</b>
+<b>Hm? HTML injection is allowed?</b>
+
+
+<script>window.alert(1);</script>
